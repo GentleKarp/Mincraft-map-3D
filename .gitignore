@@ -1,0 +1,22 @@
+# Données générées depuis votre monde (ne jamais publier)
+out/
+world/
+assets/
+*.mca
+*.jar
+
+# Textures/atlas extraits du jeu ou des mods
+textures/
+shapes/
+voxel/
+columns/
+tiles/
+*-manifest.json
+*-state.json
+*-preview.png
+overview.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
